@@ -62,5 +62,8 @@
     setupMobileNavigation();
     setupFaqAnimation();
     initI18n();
+    const chatScript = document.createElement("script");
+    chatScript.src = "assets/js/course-chat.js";
+    document.body.append(chatScript);
   });
 })();

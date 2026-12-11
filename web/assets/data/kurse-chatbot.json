@@ -1,0 +1,50 @@
+{
+  "hinweis": "Öffentliche Wissensdatei des Kursassistenten. Titel, Beschreibung und suchbegriffe können hier bearbeitet werden. Nach Änderungen muss die Website neu veröffentlicht werden. Keine vertraulichen Daten eintragen.",
+  "kurse": [
+    {
+      "titel": "KI-Grundlagen",
+      "beschreibung": "Grundlagen künstlicher Intelligenz und neuronaler Netze verstehen.",
+      "suchbegriffe": ["anfänger", "einsteiger", "einstieg", "basis", "grundkurs", "neuronale netze", "maschinelles lernen", "machine learning"]
+    },
+    {
+      "titel": "Prompt-Design",
+      "beschreibung": "Sprachmodelle mit klaren Prompts anleiten und Ergebnisse besser beurteilen.",
+      "suchbegriffe": ["prompt engineering", "prompts", "prompting", "anweisungen", "chatgpt"]
+    },
+    {
+      "titel": "Automatisierter Workflow",
+      "beschreibung": "Eigene Workflows bauen und Routineaufgaben mit KI-Agenten automatisieren.",
+      "suchbegriffe": ["automatisierung", "automatisieren", "agenten", "ki agenten", "workflow", "prozesse", "n8n"]
+    },
+    {
+      "titel": "Meine KI",
+      "beschreibung": "Lokale KI-Modelle auf dem eigenen Computer nutzen.",
+      "suchbegriffe": ["lokal", "offline", "eigener rechner", "computer", "privat", "lokale modelle"]
+    },
+    {
+      "titel": "Sprachmodelle Grundlagen",
+      "beschreibung": "Verstehen, wie Sprachmodelle arbeiten und was bei ihrer Nutzung wichtig ist.",
+      "suchbegriffe": ["llm", "large language models", "sprachmodell", "modell", "token"]
+    },
+    {
+      "titel": "Webseiten mit KI erstellen",
+      "beschreibung": "Webseiten mit KI entwerfen und hosten.",
+      "suchbegriffe": ["webseite", "website", "homepage", "webdesign", "hosting", "webentwicklung"]
+    },
+    {
+      "titel": "Nützliche KI Helfer",
+      "beschreibung": "KI-Tools für den Alltag kennenlernen.",
+      "suchbegriffe": ["tools", "helfer", "alltag", "werkzeuge", "anwendungen"]
+    },
+    {
+      "titel": "Meine erste eigene App",
+      "beschreibung": "Programme und Apps mithilfe von KI erstellen.",
+      "suchbegriffe": ["app", "programmieren", "programmierung", "vibe coding", "coding", "software"]
+    },
+    {
+      "titel": "KI Sicherheit und DSGVO",
+      "beschreibung": "Risiken bei KI-Anwendungen reduzieren und Datenschutz berücksichtigen.",
+      "suchbegriffe": ["sicherheit", "datenschutz", "dsgvo", "risiko", "compliance", "sicher", "vertraulichkeit"]
+    }
+  ]
+}
